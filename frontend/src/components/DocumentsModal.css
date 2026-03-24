@@ -1,0 +1,47 @@
+.documents-modal {
+    width: 500px;
+    /* Wider than settings modal */
+    max-width: 90vw;
+}
+
+.table-container {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.docs-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.docs-table th,
+.docs-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.docs-table th {
+    background-color: #f7fafc;
+    color: var(--text-secondary);
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+}
+
+.docs-table tr:last-child td {
+    border-bottom: none;
+}
+
+.docs-table td {
+    color: var(--text-primary);
+}
+
+.no-docs {
+    text-align: center;
+    color: var(--text-secondary);
+    padding: 20px;
+}

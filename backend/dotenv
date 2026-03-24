@@ -1,0 +1,12 @@
+export LANGSMITH_TRACING = true
+export LANGSMITH_ENDPOINT = https://api.smith.langchain.com
+export LANGSMITH_API_KEY = xxx
+export LANGSMITH_PROJECT = "Chiranjiv_GPT"
+
+export LLM_SOURCE = local
+export OPENAI_API_KEY = xxx
+export GOOGLE_API_KEY = xxx
+
+export POSTGRES_URL = "postgresql://sandeshgoel@localhost:5432/lifeos_engine"
+
+export SENTRY_DSN = "https://af9fbe7e0e6eb74d919629018f73fffb@o877604.ingest.us.sentry.io/4510826655449088" 

@@ -1,0 +1,51 @@
+:root {
+  --primary: #4FD1C5;
+  /* Teal shade from new logo */
+  --accent: #ffb7b2;
+  /* Pastel Pink */
+  --bg-color: #e0e7ee;
+  /* Soft Blue-Gray Background */
+  --surface: #ffffff;
+  --text-primary: #4a5568;
+  --text-secondary: #718096;
+  --success: #b5ead7;
+  /* Pastel Green */
+  --error: #ff9aa2;
+  /* Pastel Red */
+  --radius: 16px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 4px;
+}
